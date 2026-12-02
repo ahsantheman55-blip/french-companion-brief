@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>French Companion: build brief for Codex</title>
+  <style>
+    body {
+      margin: 0 auto;
+      max-width: 44rem;
+      padding: 1.5rem 1.25rem 3rem;
+      background: #f6f0e4;
+      color: #1c1612;
+      font-family: Georgia, "Palatino Linotype", Palatino, "Times New Roman", serif;
+      font-size: 1.125rem;
+      line-height: 1.7;
+    }
+    h1, h2, h3 { color: #3b2218; line-height: 1.3; }
+    h1 { font-size: 2rem; margin: 0 0 0.75rem; }
+    h2 { font-size: 1.5rem; margin: 2.2rem 0 0.75rem; padding-top: 0.6rem; border-top: 1px solid #c4b59a; }
+    h3 { font-size: 1.2rem; margin: 1.4rem 0 0.4rem; }
+    p, ul, ol { margin: 0 0 1rem; }
+    ul, ol { padding-left: 1.25rem; }
+    li { margin: 0.4rem 0; }
+    label { display: block; margin: 0 0 0.4rem; }
+    textarea#brief-box {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      min-height: 16rem;
+      margin: 0 0 1.5rem;
+      padding: 0.75rem;
+      border: 2px solid #3b2218;
+      border-radius: 0.25rem;
+      background: #fffdf8;
+      color: #1c1612;
+      font-family: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    button.copy-btn {
+      display: block;
+      width: 100%;
+      margin: 1rem 0;
+      padding: 1rem 1.25rem;
+      border: 3px solid #1c1612;
+      border-radius: 0.4rem;
+      background: #6b2a1f;
+      color: #fffdf8;
+      font-family: inherit;
+      font-size: 1.35rem;
+      font-weight: bold;
+      line-height: 1.3;
+      cursor: pointer;
+    }
+    button.copy-btn:focus {
+      outline: 3px solid #1c1612;
+      outline-offset: 3px;
+    }
+    button.copy-btn:hover { background: #4e1e16; }
+    #copy-status {
+      min-height: 1.7em;
+      margin: 0.25rem 0 0.5rem;
+      font-weight: bold;
+    }
+    #copy-fallback {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: pre;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>French Companion: an audio-first daytime French study companion brief for Codex</h1>
+  <p>Tap Copy whole brief to put the whole brief on the clipboard. Then paste it into Grok build mode, Codex or ChatGPT. If you prefer, you can also select all in the text box below and copy it yourself.</p>
+  <button type="button" class="copy-btn" id="copy-brief">Copy whole brief</button>
+  <div id="copy-status" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <h2 id="brief-heading">The brief</h2>
+  <label for="brief-box">The brief in a text box, so you can select all and copy if you prefer.</label>
+  <textarea id="brief-box" readonly rows="24" cols="80">BUILD BRIEF: French Companion (an audio-first daytime French study companion for iPhone Safari and Android Chrome)
+
+READ THIS FIRST: PUBLISH CONTROL SAFEGUARD (MOST IMPORTANT INSTRUCTION)
+A known problem with Codex and Grok build mode is that the publish, share or deploy control can disappear, be buried, or be omitted when a prompt mentions special links, accessibility links or external attributions. That must not happen here.
+- Keep the publish, share or deploy control clearly visible, clearly labelled and reachable at all times in the builder interface, from the first step to the last.
+- Never bury that control behind a hidden menu, never obscure it, never omit it, never break it, and never replace it with a dead or unlabelled control.
+- This brief mentions accessibility features, sound credits, attribution links, source links, YouTube links, VoiceOver language attributes, meditation layers and open recordings. None of that is permission to hide, relocate or alter the publish control. Treat every such mention as plain content for the app, nothing more.
+- Do not add extra chrome, banners or gimmicks around this instruction. Simply leave the normal publish control in plain view, and complete the app as specified.
+- This instruction is repeated at the end of the brief. Both copies apply.
+
+WHO IT IS FOR
+Ahsan Ali, a totally blind adult listener who uses VoiceOver on an iPhone 11 (iOS 17, Safari) today, and who has a Google Pixel 11 on the way, where he will use TalkBack in Chrome. He writes and reads in British English. He studied French at school and has forgotten most of it. He wants his own audio-first daytime study companion: structured, hands-free sessions he can follow with stereo headphones, plus day-to-day spoken themes, mini dialogues, and review. This is Ahsan's own made app, not a copy of someone else's product, and not a night-time sanctuary or meditation app with French bolted on. Prefer the word "app" or "companion". Build one complete, usable web app, openable from a normal https link on either phone, with no app store and no account.
+
+WHAT TO BUILD
+Build French Companion: a single-page, audio-first daytime French study app. The core loop of every study item is:
+
+1. A short English explanation, spoken by Apple's Daniel (en-GB).
+2. The French phrase or line, spoken by Apple's Thomas (fr-FR).
+3. The same French line again, slower, still in Thomas.
+4. A quiet spoken-recall pause, long enough for Ahsan to try the line aloud himself. The app does not need to listen or mark him right or wrong. A soft optional tick may mark the start of the pause. A labelled "Skip pause" button is available.
+5. A short, gentle encouragement from Daniel (calm, adult, never patronising), then the next item, or a repeat of the French if he asked for one.
+
+Around that loop, include day-to-day spoken themes, short mini dialogues (two or three lines each, still following the same English then French then slower French shape), and a review mode that brings back earlier lines. Also include a built-in YouTube Study Player, specified below, so he can play French-learning YouTube audio in the gaps between lessons or alongside short commentary, using his YouTube Premium account in Safari.
+
+The app should work offline for its own lessons, settings and cues once loaded, as far as the browser allows. The YouTube player naturally needs a network connection: say so plainly. Store progress, playlists, voice choices and every sound setting in localStorage.
+
+CORE STUDY SHAPE AND STAGES
+Start at a true "I used to know this" level, not at literary or exam French. Assume a forgotten school foundation: some sounds and phrases will come back, many will not. Never rush, never show off, and never skip the meaning.
+
+Provide clearly named stages, plus a Review deck. The current stage, item and settings are saved, and a "Resume where I left off" button is offered on load, never as autoplay.
+
+- Warm return. Greetings, yes and no, please and thank you, introducing yourself, simple questions (what is your name, how are you, do you speak English), numbers to twenty, and the most useful everyday courtesies.
+- Daily life. Time of day, meals, tea and coffee, the home, weather, the body in simple terms, feelings, and short phrases for "I am tired", "that hurts", "I need a rest", "could you repeat that, more slowly".
+- Getting about. Asking for directions, transport, shopping, food and drink, help, appointments, and polite ways to ask someone to wait or to explain again.
+- Conversation. Making plans, likes and dislikes, agreeing and disagreeing politely, and slightly longer mini dialogues of three to six lines that still stay practical.
+- Review. A spoken mix of earlier lines, with the same five-step loop, slightly less English preamble, and a clear "I know this, skip it" button as well as "Ask me this again later".
+
+Each stage should contain enough material for several short daytime sessions (think in sessions of about ten to twenty minutes, not multi-hour lectures). Write original teaching text. Do not copy lessons from any commercial course, textbook, or another app. A short word or two of grammar is welcome when it genuinely helps the ear (for example, why "je suis" and "j'ai" are different), but this is a spoken companion, not a grammar textbook.
+
+Day-to-day themes sit beside the stages, not instead of them. Offer a themed session picker (Morning, Going out, At home, Asking for help, Being polite, and so on) that assembles a short run of items from the stages. Mini dialogues should be acted clearly: Daniel may name the speakers in English first ("A shopkeeper, then you"), then Thomas speaks each French line, then the slower repeat.
+
+VERIFIED RESEARCH: CLOSEST iOS FRENCH VOICE TO APPLE'S DANIEL
+Apple's Daniel (en-GB) is the classic compact male British English system voice (identifier of the form com.apple.ttsbundle.Daniel-compact). The closest French counterpart, and the voice this app must use for French, is Apple's Thomas, the classic compact male French (France) system voice (identifiers of the form com.apple.ttsbundle.Thomas-compact or com.apple.voice.compact.fr-FR.Thomas). Thomas is the default male fr-FR voice in the same compact system-voice family as Daniel, and it is the right hardcoded choice.
+
+Verified names and tiers you may also meet on iOS 17, in AVSpeechSynthesizer and, where Safari exposes them, in speechSynthesis.getVoices():
+- Thomas, fr-FR, compact (classic default male French voice). Prefer this, and prefer Thomas (Enhanced) or a Premium Thomas when that variant is installed and actually appears in the voice list.
+- Thomas (Enhanced), fr-FR, a larger free download. Use it when present.
+- Aurélie (often listed as Aurelie, without the accent), fr-FR, female, with an Enhanced variant. A good female France-French option, not the default for this app.
+- Marie, fr-FR, a Siri female French voice.
+- Amélie, fr-CA, the classic default female Canadian French voice (com.apple.ttsbundle.Amelie-compact).
+- Nicolas, fr-CA, male Canadian French, with an Enhanced variant. This is Canadian French, not France French, so it is a fallback, not the first choice.
+- There are also Eloquence novelty voices in both fr-FR and fr-CA (names such as Eddy, Flo, Grandma, Grandpa, Jacques, Rocko, Sandy, Shelley). Do not choose these unless nothing else French exists.
+
+Important name collision, verified: iOS also lists a French Siri voice whose name is Daniel (fr-FR, identifier of the form com.apple.ttsbundle.siri_male_fr-FR_compact or com.apple.ttsbundle.siri_Daniel_fr-FR_compact). That is not Apple's British Daniel. If you match the name "Daniel" without also requiring en-GB, you can accidentally select the French Siri Daniel for English, or the wrong Daniel for French. Always match name and language together. Thomas, not French Daniel, is the French voice for this app.
+
+About the name Audrey: a check of Apple's iOS 17-era AVSpeechSynthesisVoice and Safari voice lists did not find an Apple system voice named Audrey in fr-FR or fr-CA. Do not hardcode Audrey. If a later iOS version adds a voice of that name, it may appear in the visible voice selector, but it is not a current required default.
+
+How Ahsan can download the Enhanced Thomas voice on an iPhone (iOS 17, and iOS 18 where the same path still applies):
+1. Open the Settings app.
+2. Go to Accessibility, then Spoken Content, then Voices, then French. (On some newer iOS versions the Spoken Content screen is labelled Read & Speak. If the path does not match, he can search Settings for "Voices". Live Speech also has a Voices list, but Spoken Content, or Read & Speak, is the path to give.)
+3. Open the France region if the list is split by country.
+4. Find Thomas (Enhanced), or Thomas (Premium) if offered, and tap the cloud download icon beside it. Use Wi-Fi: these files are large.
+5. Once it has downloaded, he can also select it there as the system French voice, which helps VoiceOver when VoiceOver is on.
+
+Honesty about Safari: a known limitation is that downloaded Enhanced and Premium voices often do not appear in Safari's speechSynthesis.getVoices() list, even after a successful download. Native AVSpeechSynthesizer can usually use them. For this web app, prefer any Thomas variant that Safari actually exposes, including a name containing "Enhanced" or "Premium" if one appears. The Settings download is still worth doing, because it improves VoiceOver's own French when VoiceOver is on. State this limitation in a short plain-text note on the Voice screen. Never pretend an Enhanced voice is in use if it is not in the list the page can see.
+
+VERIFIED RESEARCH: LANGUAGE SWITCHING DOES NOT REQUIRE VOICEOVER
+This is a key design fact. State it plainly in the app's own short help note as well.
+
+An iPhone app does not need VoiceOver to be enabled in order to switch between English (en-GB) and French (fr-FR).
+
+- In a Safari web app, window.speechSynthesis and SpeechSynthesisUtterance switch language independently of VoiceOver. On iOS 17 Safari, setting utterance.lang alone is not enough: iOS often ignores lang and keeps the previous or device voice unless you also set utterance.voice to a voice object whose lang matches the language you want. The correct pattern, on every utterance, is to choose the voice from speechSynthesis.getVoices() (after handling voiceschanged), assign it to utterance.voice, and also set utterance.lang to that voice's lang (en-GB for Daniel, fr-FR for Thomas). Then call speechSynthesis.speak(utterance). This works with VoiceOver on or off.
+- In a native iOS app, AVSpeechSynthesizer and AVSpeechUtterance likewise switch language independently of VoiceOver, by setting utterance.voice to AVSpeechSynthesisVoice(language: "fr-FR") or, better, to the specific Thomas voice you selected, and speaking with the synthesizer. VoiceOver is a separate screen reader. Leave prefersAssistiveTechnologySettings at its default of false, so VoiceOver's own voice, rate and pitch do not override Thomas and Daniel when VoiceOver happens to be on. (If that property is true and VoiceOver is on, assistive settings take precedence over the utterance's voice.)
+- Apple's AVSpeechSynthesizer documentation describes selecting a voice on the utterance and speaking it. Nothing in that API requires VoiceOver. VoiceOver only needs to be on for the listener to hear the screen reader. The companion's own speech is a different engine.
+
+Therefore: normal audiobook and study controls (Play, Pause, Next, Previous, Repeat French, Slower French) MUST NOT depend on VoiceOver. They must drive the app's own speech engine (window.speechSynthesis in this web app) so they work identically with VoiceOver on or off. Do not require the listener to turn VoiceOver on to hear French. Do not use VoiceOver-only gestures as the only way to repeat or slow the French line.
+
+When VoiceOver is on, still make VoiceOver's own automatic language switching smooth: put lang="en-GB" on the page and on English text, and wrap every visible French phrase in an element with lang="fr" or lang="fr-FR" (for example a span around the French line in the transcript). That helps VoiceOver choose a French voice when the listener lands on French text. It is an addition, not a substitute, for the app's own Daniel and Thomas engine.
+
+VOICES: DANIEL FOR ENGLISH, THOMAS FOR FRENCH, HARDCODED BY NAME
+The browser's default voice setting often fails on iPhone Safari and does not reliably apply. You must hardcode the voices by name and language, and select them explicitly in code on every utterance.
+
+Load voices with speechSynthesis.getVoices() and the voiceschanged event, retrying for a few seconds because iOS fills the list late. Do not assume a voice object stays valid: refresh after voiceschanged.
+
+English voice preference order (use for every English utterance):
+1. A voice whose name contains "Daniel" (match /Daniel/i on voice.name) and whose lang is en-GB (match /en[-_]GB/i on voice.lang). This is Apple's British Daniel. Prefer an Enhanced or Premium Daniel if that exact pair is present.
+2. Any other en-GB voice, preferring a male one where the name shows it.
+3. The device default, as a last resort only, after saying that no British voice was found.
+
+French voice preference order (use for every French utterance):
+1. A voice whose name matches Thomas, including "Thomas (Enhanced)" or "Thomas (Premium)", and whose lang is fr-FR (match /fr[-_]FR/i on voice.lang). Prefer the Enhanced or Premium variant when it is actually in the list. Match /\bThomas\b/i on voice.name so you do not grab an unrelated name, and do not treat the French Siri voice named Daniel as a match.
+2. Any other fr-FR voice named Thomas.
+3. Any other fr-FR voice, preferring a clearly male non-novelty voice if one exists, and avoiding Eloquence novelty names (Eddy, Flo, Grandma, Grandpa, Jacques, Rocko, Sandy, Shelley) unless nothing else is available.
+4. Any French voice, including fr-CA (Amélie or Nicolas), as a fallback, with a short spoken and visible status such as "Thomas is not on this device. Using a French voice instead."
+5. The device default, as a last resort only, after saying that no French voice was found.
+
+On the Google Pixel 11 in Chrome, Apple's Daniel and Thomas will be absent. Choose the best available English (United Kingdom) voice for English and the best available French voice for French (prefer fr-FR, then any fr), preferring a male voice where the name shows it, and say so plainly in the status text, for example "Daniel is not on this device. Using a British English voice instead." and "Thomas is not on this device. Using a French voice instead."
+
+Set utterance.voice to the chosen voice object and utterance.lang to that voice's lang on every utterance. English and French utterances in the same session will therefore alternate voices without any VoiceOver involvement.
+
+Keep a visible, labelled voice selector (a real select element, or two: one for English, one for French) listing the available voices, showing Daniel and Thomas selected when found, and save the listener's choice in localStorage. Use no pitch tricks, no joke voices and no cartoon accents. Rate runs from 0.7 to 1.6 with a default of 1 for English and for normal French, controlled by a labelled slider with plus and minus buttons. "Slower French" speaks the current French line at a distinctly slower rate (around 0.7, still clear, never slurred or comically slow) without changing the saved default rate. "Repeat French" repeats the current French line at the normal French rate.
+
+RELIABLE SPEECH ENGINE (iPhone Safari first, Android Chrome too; follow exactly)
+- Split narration into chunks of 200 characters or fewer at natural sentence and clause boundaries (full stops, question marks, semicolons, then commas, then spaces as a last resort). Never split mid-word. A single French phrase should usually be one chunk. Prepare the chunks for each item once, and keep a chunk index for position.
+- Speak one utterance at a time. Keep a strong module-level reference to the current SpeechSynthesisUtterance (and to the chunk array and index) so it cannot be garbage collected, which is a known cause of speech stopping part way through on iOS.
+- Advance on the utterance's onend. Also handle onerror: log it quietly, retry the same chunk once or twice, then move on.
+- Add a watchdog timer: if no onend or boundary event arrives within a sensible time for that chunk (for example, the chunk's estimated duration plus several seconds), call speechSynthesis.cancel() and restart from the current chunk. Clear the watchdog on every end, error, pause and stop.
+- Do not call speechSynthesis.pause() and resume() as the main pause mechanism on iOS because it is unreliable. Implement Pause as cancel plus remember the current chunk index and which step of the five-step loop you are on, and Play as speak again from that point.
+- Unlock audio on the Play tap: the first speak call and the first Web Audio context creation or resume must happen directly inside the user's Play tap handler, because iOS Safari blocks them otherwise. Never autoplay on page load.
+- For long listening, if the page has been speaking for several minutes, quietly cancel and re-speak at the next chunk boundary every so often, to avoid long-running speech stalls, without any audible gap if possible.
+- One aria-live="polite" status region for short messages ("Playing: daily life, item 4", "Paused", "Voice: Thomas", "Slower French"). Keep updates short so VoiceOver or TalkBack does not talk over the lesson. The lesson text itself must not be inside a live region.
+- Use the Media Session API (navigator.mediaSession) where available, with metadata (title, stage, item) and action handlers for play, pause, previoustrack and nexttrack, so lock-screen and earbud controls work on Android Chrome and, where the browser allows, on iPhone Safari. Say honestly, in a short plain-text note on the page, that speech synthesis may pause when the screen locks on iPhone Safari, that Android Chrome usually keeps going with the screen off, and which setup works best.
+
+PLAYBACK AND STUDY CONTROLS (clean, no naughty VoiceOver tricks)
+This is a daytime study companion. Navigation must be clear, compact, and grouped under headings so a screen-reader user can jump by heading. Use h1 for the app title and h2 for each group. Use native button elements for every control, with plain visible text. These controls must work with VoiceOver on or off, because they use the app's own speech engine.
+
+Include, at least:
+- h2 "Now playing": the stage or theme title, the current item, and a plain text progress line (for example "Daily life, item 4 of 18").
+- h2 "Playback": Previous, Play or Pause (one button whose label changes, announced politely), Next, Repeat French, and Slower French. Also Restart item, and Skip pause. These are mandatory and must not require VoiceOver.
+- h2 "Stages and themes": a jump list of stages, Review, and the day-to-day themes, as real buttons or a native select with a Go button. Mark the current one.
+- h2 "Reading speed": slider, plus and minus buttons, and a reset, applying to English and to normal French. Slower French stays a separate one-shot control.
+- h2 "Voices": the English and French voice selectors and status, plus the short note on downloading Thomas (Enhanced) and the Safari limitation.
+- h2 "YouTube Study Player": specified below.
+- h2 "Sounds": the sound sliders described below, including meditation layers.
+- h2 "Transcript": the current item's English and French text, with lang attributes as specified, collapsed by default behind a clearly labelled button, never read twice by the app's own engine and the live region.
+- h2 "Sources, credits and help": credits for every recorded sound with its licence, a short explanation that language switching does not need VoiceOver, the YouTube and lock-screen honesty notes, and a plain-text note on device limitations.
+
+Rules:
+- Compact small buttons grouped under clear headings (h1, h2), fewer pages, less scrolling. Everything on one page. No tables.
+- No gimmicky or "naughty" VoiceOver tricks. No hidden labels, no misleading button names, no focus traps, no off-screen decoy controls, no decorative controls that waste a swipe, no custom gestures that fight VoiceOver or TalkBack, no auto-moving focus, no sound that masks the screen reader.
+- Never move focus unexpectedly, except that when speech stops and a tap is needed, the Play button may take focus once.
+- Save stage, item, loop step, chunk position, rate, voices and every sound setting in localStorage after every item, and resume exactly where the listener left off, with a plain button "Resume where I left off" and a short announcement on load, never an autoplay.
+- Item end: a soft chime is optional and quiet; then continue to the next item if a labelled "Continue to next item automatically" checkbox is on (default on).
+- Work offline after the first load for the companion's own lessons: include a simple service worker and web app manifest so the page can be installed as a web app on Android Chrome and added to the home screen on iPhone. All lesson text lives in local script files, not fetched from a remote service. YouTube and any optional remote recordings naturally need a network: say so.
+- Keep the page keyboard-accessible, with strong visible focus outlines, high contrast and a font size of at least 1.125rem.
+
+YOUTUBE STUDY PLAYER (official IFrame API only; honest iOS Safari design)
+Ahsan has YouTube Premium and wants to play French-learning YouTube audio inside this daytime companion, in the gaps between lessons or alongside short commentary. Build a clean YouTube Study Player with the official YouTube IFrame Player API only (load https://www.youtube.com/iframe_api and construct a YT.Player). Never scrape, download, cache or strip YouTube audio or video streams. Never build a hidden audio-only pirate player. Never block or fake YouTube's own player chrome in a way that breaks their terms.
+
+How it should work:
+- Under the "YouTube Study Player" heading, Ahsan can paste a YouTube video or playlist link into a labelled text field and add it to a personal playlist, which is saved in localStorage and can be edited, reordered, and deleted item by item. Accept ordinary youtube.com and youtu.be links, including playlist links, and reject anything that is not a YouTube link, with a short spoken and visible status.
+- Also ship a small curated starter list of well-known French-learning channels, as an editable starting playlist he can add to or clear. Verify the URLs at build time and use the official current channel or a clearly named current playlist from each. A verified starting set, checked in December 2026, is: Easy French (https://www.youtube.com/@EasyFrench), InnerFrench (https://www.youtube.com/@innerfrench), Français Authentique (https://www.youtube.com/@FrancaisAuthentique), Comme une Française (https://www.youtube.com/@commeunefrancaise), and Learn French with Alexa (https://www.youtube.com/@learnfrenchwithalexa). These are starting suggestions only, not endorsements, and he can replace them all with his own links.
+- Embed the official player with playerVars that include playsinline: 1 so iPhone Safari can play in place rather than forcing an immediate full-screen jump. Give the player a viewport large enough for its controls (the API requires at least 200 by 200 pixels; a 16:9 player of about 480 by 270 is a sensible minimum). Load the API and create the player in a clearly labelled region, with a visible, ordinary Play control.
+- iOS Safari and the YouTube IFrame API both require a user tap to start audible playback. Do not autoplay a YouTube video on page load, on lesson end, or from a script without a tap. Listen for onAutoplayBlocked and, if it fires, leave a clearly labelled Play control on or beside the player and say in the status that a tap is needed. After that first user-started playback, the official API's ordinary play, pause and cue methods may be used as the platform allows.
+- YouTube Premium: if Ahsan is signed into YouTube in Safari with his Premium account, the official embedded player plays ad-free under YouTube's own rules. The app must not try to hide, skip or strip adverts itself. Add a short plain-text note: "To play ad-free, sign into YouTube in Safari with your Premium account. This app uses YouTube's official player and does not remove adverts on its own."
+- iOS Safari may still pause an embedded YouTube player when the screen locks or the page goes to the background. Say this honestly. Beside every video, provide a one-tap "Open in YouTube app" button that opens the same video or playlist on youtube.com (or the matching youtu.be link). On an iPhone with the YouTube app installed, that hand-off is the reliable way to keep listening with the screen locked, including with YouTube Premium background listening. Never claim the in-page embed will keep playing with the screen off if it will not.
+- The study app's own Daniel and Thomas speech, and the YouTube player, should not talk over each other. If the companion is speaking, a YouTube Play tap should pause the lesson speech first. If a lesson Play is tapped, pause the YouTube player if it is running. Announce the change briefly.
+- Optional short commentary around a video is allowed (a Daniel sentence such as "Here is your InnerFrench video. Open it in the YouTube app if you want it to keep playing with the screen locked."), but do not narrate over the YouTube audio.
+
+OPTIONAL OPEN FRENCH RECORDINGS
+If the builder adds any native French audio of real speakers, use only clearly licensed open recordings, for example Lingua Libre (https://lingualibre.org/), Wikimedia Commons, or public-domain LibriVox French readings. Credit each file on the page with title, author, source and licence (CC0, CC BY, or public domain as the file actually states). These are a welcome extra beside Thomas, not a replacement for the synthesised study loop. Never use BBC sounds, and never use a recording whose licence is unclear or non-commercial only.
+
+TARGET DEVICES
+Primary target: iPhone 11, iOS 17, Safari, with VoiceOver available but not required for study playback. This is the device the app must be designed and tested against first.
+Second target: Google Pixel 11, Android Chrome, with TalkBack. Design for it now: standard web speech, TalkBack-safe native buttons, en-GB and fr-FR voice fallbacks as specified, and honest notes where a behaviour differs from iPhone Safari (in particular, background speech is usually more reliable on Chrome than on iPhone Safari, and YouTube background behaviour may also differ).
+A mouse and keyboard on a desktop browser are a bonus, not the design centre.
+
+SOUND DESIGN: REAL RECORDINGS FIRST
+Prefer real recorded sounds with a clear Creative Commons licence (CC0 or CC BY) or public-domain recordings over synthesised ones whenever suitable free recordings exist. Search Freesound, Wikimedia Commons and similar open archives, check the licence on each file, and credit every recording on the page with title, author, source and licence. No BBC sounds, and no sound whose licence is unclear or non-commercial only. Only if you cannot find a suitable free recording for a cue should you synthesise it with the Web Audio API, and say so in the credits. Keep every file small and compress it (short Opus or MP3) so the app loads quickly and works offline.
+
+Use sound sparingly. Duck all effects and beds well below speech. Suggested cues, each with one meaning only:
+- A very short soft chime for the start of a new item or stage (a real bell or bowl if a good CC0 recording exists).
+- A different quiet mark for the start of the spoken-recall pause (for example a soft wood tick).
+- A gentle success or encouragement cue after the pause, quieter than the voices.
+- Optional tiny transition sounds when switching from English to French and back, only if they stay short and never delay the voice. Do not reuse one sound for two meanings.
+
+MEDITATION AND AMBIENT LAYERS: ALL OFF BY DEFAULT
+These are optional and must never start on their own. This is a daytime study app, so keep any bed very quiet and easy to silence.
+- Brainwave-style tone beds, each its own layer with its own labelled volume slider with plus and minus buttons and its own mute button: Slow (a very quiet bed with a slow delta-range pulse around two beats a second), Dream (a theta-range pulse around six), Calm (an alpha-range pulse around ten) and Clear (a low beta-range pulse around fourteen). Synthesised with the Web Audio API by nature (isochronic pulses on a soft carrier, or binaural beats with a clear note that binaural beats need stereo headphones); say so honestly in the credits. They are relaxation sounds, with no health, therapeutic or brain-changing claims, and the page says so plainly.
+- Crystal-bowl layers, each its own layer with its own slider and mute: Low bowl, Middle bowl and High shimmer. Prefer real CC0 or Creative Commons recordings of crystal singing bowls, looped smoothly and compressed, with credits.
+- An optional very quiet room bed (a calm indoor room tone only), off by default, with its own slider and mute.
+- Every layer is off by default, silent until its slider is raised or its Play button is pressed, never started automatically, and never used to hide anything. Zero voices, zero speech and zero subliminal messages in any layer. Nothing hidden under the audio.
+- The page says plainly, near these controls, that the tone beds work best on headphones, may not suit everyone, and should be off when walking outdoors, crossing roads or travelling, so that the listener can always hear his surroundings. A single "Stop all meditation layers" button silences them at once.
+
+NEGATIVE CONSTRAINTS (follow these strictly)
+- No gimmicky or "naughty" VoiceOver tricks, no joke voices, no novelty accents, no pantomime characters.
+- No tables. No pop-ups, no alert() dialogs, no autoplay on load, no login, no tracking, no adverts.
+- No BBC sounds. No sound or text of unclear licence. No copying of lessons, dialogues or large passages from commercial courses, textbooks, Wikipedia or other apps. Write original teaching text.
+- No hidden or confusing page structure. No content that depends on sighted layout.
+- No excessive effects, no stings, no jump-scares.
+- No em dashes anywhere in the teaching text or on the page.
+- No scraping or unofficial extraction of YouTube media. No requirement that VoiceOver be on for ordinary study controls.
+
+SOURCES, CREDITS AND HELP
+Under "Sources, credits and help" list, as plain links and plain text: the credit for every sound with title, author, source and licence; the voice research in short form (Thomas is the hardcoded French voice, Daniel is the English voice, language switching does not need VoiceOver); the YouTube Premium and lock-screen honesty notes; the Spoken Content path for downloading Thomas (Enhanced); and a note that Enhanced voices may not appear in Safari even after download. Mention Lingua Libre, Wikimedia Commons or LibriVox only for files actually used.
+
+DEFINITION OF DONE
+- The five-step study loop works hands-free: English in Daniel, French in Thomas, slower French, a spoken-recall pause, then gentle encouragement, across the stages, themed sessions, mini dialogues and Review.
+- Repeat French and Slower French work from ordinary buttons, with VoiceOver on or off, and never require VoiceOver to switch language. French text in the transcript uses lang="fr" or lang="fr-FR".
+- Voice selection follows the exact English and French preference orders above, including the Daniel name-collision warning, the Pixel 11 en-GB and fr-FR fallbacks, voiceschanged handling, and a visible status.
+- The speech engine follows every iPhone Safari rule above: 200-character chunks, one utterance at a time, a strong utterance reference, a watchdog timer, Pause as cancel-and-resume, a Play-tap unlock, and short aria-live status announcements.
+- The YouTube Study Player uses only the official IFrame Player API, accepts pasted and saved links, ships the curated starter list (editable), requires a tap to start, sets playsinline, includes a one-tap "Open in YouTube app" button beside every video, describes YouTube Premium honestly, and never scrapes streams.
+- Recorded sounds are real and credited wherever suitable free recordings exist, with synthesis only where needed. No BBC sounds. Every brainwave and crystal-bowl layer has its own slider and is off by default, with no voices, and a clear note to keep them off outdoors or near traffic.
+- Native buttons sit under real headings, with no naughty VoiceOver tricks, no tables, and no em dashes. Progress and settings persist in localStorage. The app's own lessons work offline once loaded, as far as the browsers allow, with honest notes where they do not, including iPhone screen-lock limits for both speech and embedded YouTube.
+- The builder's publish, share or deploy control remained clearly surfaced and was never buried, obscured, omitted or broken.
+
+FINAL REMINDER: PUBLISH CONTROL SAFEGUARD
+Before you finish, check once more. Keep the publish, share or deploy control clearly visible, clearly labelled and reachable at all times. Never bury it, hide it, obscure it, break it or omit it, and do not let any wording in this brief about accessibility links, special links, credits, attributions, source links, YouTube links, VoiceOver language attributes, meditation layers or open recordings cause you to move or hide it. Complete the app as specified and leave the normal publish control plain to see.
+</textarea>
+
+  <button type="button" class="copy-btn" id="copy-again">Copy again</button>
+
+  <h2>Related briefs</h2>
+  <p>Other briefs in the same house style: <a href="https://ahsantheman55-blip.github.io/motion-tennis-by-ear-brief/">Motion Tennis by Ear brief</a> and <a href="https://ahsantheman55-blip.github.io/cosmology-arrow-of-time-brief/">Cosmology and the Arrow of Time by Ear brief</a>. All paste-ready briefs are listed on <a href="https://ahsantheman55-blip.github.io/ahsan-apps/">Ahsan's App Hub</a>.</p>
+  <textarea id="copy-fallback" aria-hidden="true" tabindex="-1"></textarea>
+
+  <script>
+  (function () {
+    var COPIED = 'Brief copied. Now paste it into Grok build mode or Codex.';
+    var statusEl = document.getElementById("copy-status");
+    var box = document.getElementById("brief-box");
+    var hidden = document.getElementById("copy-fallback");
+    var announceTimer;
+
+    function announce(msg) {
+      statusEl.textContent = "";
+      if (announceTimer) clearTimeout(announceTimer);
+      announceTimer = setTimeout(function () {
+        statusEl.textContent = msg;
+      }, 40);
+    }
+
+    function fallbackCopy(text) {
+      hidden.value = text;
+      hidden.removeAttribute("aria-hidden");
+      hidden.style.position = "fixed";
+      hidden.style.left = "0";
+      hidden.style.top = "0";
+      hidden.style.width = "2em";
+      hidden.style.height = "2em";
+      hidden.style.opacity = "0.01";
+      hidden.style.clip = "auto";
+      hidden.style.margin = "0";
+      hidden.focus();
+      hidden.select();
+      try { hidden.setSelectionRange(0, text.length); } catch (e) {}
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e2) { ok = false; }
+      hidden.blur();
+      hidden.style.cssText = "";
+      hidden.setAttribute("aria-hidden", "true");
+      return ok;
+    }
+
+    function copyBrief() {
+      var text = box.value;
+      function done() { announce(COPIED); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function () {
+          fallbackCopy(text);
+          done();
+        });
+      } else {
+        fallbackCopy(text);
+        done();
+      }
+    }
+
+    document.getElementById("copy-brief").addEventListener("click", copyBrief);
+    document.getElementById("copy-again").addEventListener("click", copyBrief);
+  })();
+  </script>
+</body>
+</html>
